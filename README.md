@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 
-- 💼 Currently working as **Associate Software Developer at 75Way Technologies**
+- 💼 Currently working as ** SDE at Abstrabit Technologies**
 - 🌱 Working extensively with **MERN Stack & Next.js**
 - ⚡ Passionate about building **scalable full-stack applications & clean UI experiences**
 - 👨‍💻 All of my projects are available at  
